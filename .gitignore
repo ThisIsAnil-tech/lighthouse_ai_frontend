@@ -7,34 +7,17 @@
 .DS_Store
 Thumbs.db
 
-# -------------------------
-# Python Backend
-# -------------------------
-backend/venv/
-backend/__pycache__/
-backend/**/*.pyc
-backend/.pytest_cache/
-backend/.mypy_cache/
-backend/.pylint.d/
-backend/.coverage
-backend/coverage.xml
-backend/.env
-backend/.env.local
 
-# FastAPI build artifacts
-backend/.ruff_cache/
-backend/.benchmarks/
-
-# -------------------------
 # Node Frontend (React + Vite)
 # -------------------------
-frontend/node_modules/
-frontend/dist/
-frontend/.vite/
-frontend/.env
-frontend/.env.local
-frontend/npm-debug.log
-frontend/yarn-error.log
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+.env.local
+npm-debug.log
+yarn-error.log
 
 # -------------------------
 # IDE / Editor
